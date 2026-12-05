@@ -75,5 +75,17 @@ Entretien, embellissement et aménagement paysager en Polynésie française.</p>
 <p>Votre petit coin d'Éden</p>
 <p>Polynésie française</p>
 </footer>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#123D2B">
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .catch(error => console.error("Service Worker:", error));
+  });
+}
+</script>
+
 </body>
 </html>
